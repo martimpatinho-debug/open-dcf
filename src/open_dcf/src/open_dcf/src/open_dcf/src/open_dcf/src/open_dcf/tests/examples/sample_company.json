@@ -1,0 +1,17 @@
+{
+  "company_name": "Example Corp",
+  "currency": "EUR",
+  "projected_fcff": [100, 112, 125, 138, 150],
+  "wacc_inputs": {
+    "risk_free_rate": 0.03,
+    "equity_risk_premium": 0.055,
+    "beta": 1.1,
+    "cost_of_debt_pre_tax": 0.045,
+    "tax_rate": 0.21,
+    "equity_value": 1600,
+    "debt_value": 400
+  },
+  "terminal_growth_rate": 0.02,
+  "net_debt": 300,
+  "shares_outstanding": 100
+}
